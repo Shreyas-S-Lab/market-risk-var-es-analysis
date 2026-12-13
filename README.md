@@ -58,3 +58,11 @@ Models 1-day 99% VaR and 97.5% Expected Shortfall across Normal (2019) and Stres
    DB_PASSWORD=your_postgres_password
    DB_HOST=localhost
    DB_PORT=5432
+   ```
+3. **Install Dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. **Run the Pipeline:** Open market_risk_var_es_analysis.ipynb in Jupyter and run all cells (Kernel -> Restart & Run All) to ingest NIFTYBEES.NS prices into          PostgreSQL, execute the corporate-action data cleaning audit (sql/02_data_cleaning.sql), compute regime VaR/ES metrics, and regenerate
+   niftybees_var_es_regime_analysis.png.
+   
